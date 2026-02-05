@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>PokéDex - Kanto Tech</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Nunito:wght@400;600;700&family=Roboto+Mono:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-bg"></div>
+    <h1 class="hero-logo">POKÉMON</h1>
+  </header>
+
+  <section class="search-section">
+    <div class="search-section-inner">
+      <div class="search-by-type">
+        <label class="search-label">
+          <svg class="search-label-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+          Tipo
+        </label>
+        <nav class="type-strip" id="type-strip" aria-label="Filtro por tipo"></nav>
+      </div>
+    </div>
+  </section>
+
+  <section class="buscador-container">
+    <div class="buscador-inner">
+      <div class="search-bar-wrap">
+        <input type="text" id="search-input" class="search-input" placeholder="Busco un Pokemon o su número de PokéDex" autocomplete="off">
+        <button type="button" id="search-btn" class="search-btn" aria-label="Buscar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="not-container">
+    <div class="not-inner">
+      <label class="not-pill-wrap">
+        <input type="checkbox" id="not-operator" class="not-checkbox" aria-label="Operador NOT (excluir)">
+        <span class="not-pill">
+          <span class="not-pill-text">NOT</span>
+          <span class="not-pill-close" aria-hidden="true">×</span>
+        </span>
+      </label>
+      <button type="button" id="btn-test-error" class="btn-test-error" aria-label="Probar redirección a pantalla de error">Probar error</button>
+    </div>
+  </section>
+
+  <main class="container">
+    <p id="loading-msg" class="loading-msg">Cargando Pokémon…</p>
+    <div id="cards-grid" class="cards-grid" hidden></div>
+    <p id="empty-msg" class="empty-msg" hidden>No hay resultados.</p>
+  </main>
+
+  <footer class="bottom-bar">
+    <a href="https://pokeapi.co" target="_blank" rel="noopener" class="btn-visit">
+      Visitar sitio
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7"/><path d="M17 7h-6v6"/></svg>
+    </a>
+    <div class="pagination">
+      <button type="button" id="btn-prev" class="btn-page" aria-label="Anterior">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+        Anterior
+      </button>
+      <button type="button" id="btn-next" class="btn-page" aria-label="Próximo">
+        Próximo
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+      </button>
+    </div>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

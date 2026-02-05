@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Error - PokéDex</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { height: 100%; overflow: hidden; }
+    body {
+      background: #111 url('img/ERROR.webp') center center / cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    a.volver {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%);
+      padding: 12px 24px;
+      background: rgba(0, 0, 0, 0.6);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 12px;
+      font-family: sans-serif;
+      font-weight: 600;
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+    a.volver:hover { background: rgba(0, 0, 0, 0.8); }
+  </style>
+</head>
+<body>
+  <a href="index.html" class="volver">Volver al PokéDex</a>
+</body>
+</html>
